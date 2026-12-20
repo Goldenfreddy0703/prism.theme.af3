@@ -10,9 +10,8 @@
     <include>Animation_FadeIn</include>
     <controls>
         <control type="group">
-            <include>Dimension_UpNext</include>
             <control type="group">
-                <right>view_menu</right>
+                <right>view_pad</right>
                 <control type="grouplist">
                     <top>860</top>
                     <width>200</width>

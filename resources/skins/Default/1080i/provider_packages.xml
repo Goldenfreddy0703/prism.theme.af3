@@ -41,7 +41,7 @@
             <width>100%</width>
             <height>50</height>
             <label>[UPPERCASE][COLOR $INFO[Window().Property(settings.color)]]Prism[/COLOR] - $ADDON[plugin.video.prism 30556][/UPPERCASE]</label>
-            <font>font37</font>
+            <font>font_head_bold</font>
             <textcolor>white</textcolor>
         </control>
 
