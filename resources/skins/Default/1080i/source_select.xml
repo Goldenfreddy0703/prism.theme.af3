@@ -141,13 +141,24 @@
 						<control type="label">
 							<left>122</left>
 							<top>0</top>
-							<width>810</width>
+							<width>650</width>
 							<height>66</height>
 							<font>font_tiny</font>
 							<textcolor>dialog_fg_90</textcolor>
 							<align>left</align>
 							<aligny>center</aligny>
 							<label>$INFO[ListItem.Property(release_title)]</label>
+						</control>
+						<control type="label">
+							<left>780</left>
+							<top>0</top>
+							<width>160</width>
+							<height>66</height>
+							<font>font_tiny</font>
+							<textcolor>dialog_fg_70</textcolor>
+							<align>right</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Property(seeds),,  $ADDON[plugin.video.prism 30486]]</label>
 						</control>
 						<control type="label">
 							<left>940</left>
@@ -220,13 +231,24 @@
 						<control type="label">
 							<left>122</left>
 							<top>0</top>
-							<width>810</width>
+							<width>650</width>
 							<height>66</height>
 							<font>font_tiny</font>
 							<textcolor>dialog_fg_90</textcolor>
 							<align>left</align>
 							<aligny>center</aligny>
 							<label>$INFO[ListItem.Property(release_title)]</label>
+						</control>
+						<control type="label">
+							<left>780</left>
+							<top>0</top>
+							<width>160</width>
+							<height>66</height>
+							<font>font_tiny</font>
+							<textcolor>dialog_fg_70</textcolor>
+							<align>right</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Property(seeds),,  $ADDON[plugin.video.prism 30486]]</label>
 						</control>
 						<control type="label">
 							<left>940</left>
@@ -304,7 +326,7 @@
 							<control type="label">
 								<left>122</left>
 								<top>0</top>
-								<width>810</width>
+								<width>650</width>
 								<height>66</height>
 								<font>font_mini_bold</font>
 								<textcolor>$VAR[ColorSelected]</textcolor>
@@ -312,6 +334,17 @@
 								<aligny>center</aligny>
 								<scroll>true</scroll>
 								<label>$INFO[ListItem.Property(release_title)]</label>
+							</control>
+							<control type="label">
+								<left>780</left>
+								<top>0</top>
+								<width>160</width>
+								<height>66</height>
+								<font>font_tiny</font>
+								<textcolor>$VAR[ColorSelected]</textcolor>
+								<align>right</align>
+								<aligny>center</aligny>
+								<label>$INFO[ListItem.Property(seeds),,  $ADDON[plugin.video.prism 30486]]</label>
 							</control>
 							<control type="label">
 								<left>940</left>
